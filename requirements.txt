@@ -1,0 +1,14 @@
+***
+# GUI Framework
+customtkinter
+
+# AI & Intelligence
+ollama
+
+# Audio & Voice Processing
+SpeechRecognition
+pygame
+pyaudio
+
+# System Utilities
+psutil
